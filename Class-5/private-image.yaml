@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod 
+metadata: 
+  name: wordpress
+spec: 
+  containers: 
+  - name: wordpress
+    image: khbekzod/mywordpress:1.0.0
+    imagePullSecrets:
+    - name: dockerhub-secret
+    
